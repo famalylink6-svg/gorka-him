@@ -1,4 +1,3 @@
-
 name: Build GORKA HIM APK
 
 on:
@@ -21,12 +20,9 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: Build APK
+      - name: Check project
         run: |
-          echo "HTML file found:"
+          echo "Checking GORKA HIM..."
           ls -la
           test -f index.html
-          echo "HTML is ready. Android project setup is the next step."
+          echo "HTML file found successfully!"
